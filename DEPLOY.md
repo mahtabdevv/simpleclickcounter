@@ -20,7 +20,10 @@ point at one).
    `simpleclickcounter-site.vercel.app`.
 4. **Verify the preview 16/16 before touching DNS** (checklist below).
 5. Add the domain: Project → Settings → Domains → add
-   `simpleclickcounter.net` (and `www.simpleclickcounter.net` if you use it).
+   `www.simpleclickcounter.net` as the primary domain, and
+   `simpleclickcounter.net` redirecting to it. The canonical tags, sitemap
+   and robots.txt all use the www address (`SITE_URL` in `lib/meta.js`), so
+   the primary domain in Vercel must stay www — change both together.
    Vercel shows the DNS records to add.
 6. The `/hello-world/` → `/` 301 is already in `vercel.json`.
 
@@ -78,7 +81,7 @@ Plus:
 2. At your registrar / Hostinger DNS, point the domain at the new host
    (Vercel or Cloudflare — the records the host showed you in step 5/6).
    Do NOT delete the WordPress hosting yet.
-3. Wait for DNS to propagate, then open `https://simpleclickcounter.net/`
+3. Wait for DNS to propagate, then open `https://www.simpleclickcounter.net/`
    and re-run the 16/16 check on the live domain.
 4. In Google Search Console: resubmit `sitemap.xml`, request indexing for
    `/` and `/tally-counter/` first, then the rest. Monitor for 7 days.
