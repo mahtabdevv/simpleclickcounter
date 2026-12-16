@@ -566,7 +566,7 @@ export function MultiCounter() {
 
 export function EmbedSnippet() {
   const [copied, setCopied] = useState(false);
-  const code = `<iframe src="https://simpleclickcounter.net/" width="100%" height="420" style="border:1px solid #e2e8f0;border-radius:12px;" title="Free Click Counter Online"></iframe>`;
+  const code = `<iframe src="https://www.simpleclickcounter.net/" width="100%" height="420" style="border:1px solid #e2e8f0;border-radius:12px;" title="Free Click Counter Online"></iframe>`;
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(code);

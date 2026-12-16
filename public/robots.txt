@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://simpleclickcounter.net/sitemap.xml
+Sitemap: https://www.simpleclickcounter.net/sitemap.xml
