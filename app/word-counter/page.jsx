@@ -39,6 +39,17 @@ export default function WordCounterPage() {
         </tbody>
       </table></div>
 
+      <h2>Word count, character count and sentence count</h2>
+      <p>
+        This <strong>free word counter online</strong> gives you a live{" "}
+        <strong>word count</strong>, a <strong>character count</strong> with
+        and without spaces, and a <strong>sentence counter</strong> in one
+        place. Use it as a character counter for social posts, a word count
+        checker for essays and assignments, or a paragraph counter for
+        articles. The reading time estimate tells you how long your text takes
+        to read.
+      </p>
+
       <UseCases cases={CASES} title="When length matters" />
 
       <h2>Private by default</h2>

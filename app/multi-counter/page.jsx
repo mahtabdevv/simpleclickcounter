@@ -36,6 +36,17 @@ export default function MultiCounterPage() {
         ]}
       />
 
+      <h2>A multiple counter app with no download</h2>
+      <p>
+        This <strong>multi counter online</strong> is a{" "}
+        <strong>multiple counter app</strong> that runs in your browser. Add
+        as many <strong>multiple counters</strong> as you need, give each one
+        a name, and count them side by side with a grand total. It works as a{" "}
+        <strong>multiple tally counter online</strong> for votes, a stock
+        counter for several products, and an attendance counter for separate
+        groups.
+      </p>
+
       <UseCases cases={CASES} />
 
       <h2>One counter or many?</h2>

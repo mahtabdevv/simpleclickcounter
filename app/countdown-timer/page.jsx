@@ -36,6 +36,17 @@ export default function CountdownTimerPage() {
         ]}
       />
 
+      <h2>A countdown timer and click counter timer in one place</h2>
+      <p>
+        This <strong>countdown timer online</strong> runs in any browser with
+        no download. Pair it with the click counter and you have a{" "}
+        <strong>click counter with timer</strong>: count reps, taps or items
+        while the clock runs, then stop when it beeps. People use it as a{" "}
+        <strong>countdown clicker</strong> for timed rounds, a{" "}
+        <strong>tap counter with timer</strong> for click-speed tests and a{" "}
+        <strong>clicker counter with timer</strong> for workouts.
+      </p>
+
       <UseCases cases={CASES} />
 
       <div className="callout">

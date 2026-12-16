@@ -50,6 +50,24 @@ export default function TallyCounterPage() {
         why they still beat a single number when the count has to be shared.
       </p>
 
+      <h2>A tally counter app that works in any browser</h2>
+      <p>
+        This <strong>online tally counter</strong> replaces the hand tally
+        counter on a clipboard. Use it as a <strong>tally app</strong> on your
+        phone, a <strong>digital tally counter</strong> on a laptop, or an
+        electronic tally counter that never runs out of paper. Every tap is a{" "}
+        <strong>tally marker</strong>, and the marks group themselves into fives
+        — so it is also a <strong>tally mark counter</strong> and a{" "}
+        <strong>tally tracker</strong> that adds up the total for you.
+      </p>
+      <p>
+        Teachers use it as a tally board for class votes, event staff as a
+        tally clicker at the door, and quiz hosts as a tally keeper for points.
+        Need several tallies side by side? The{" "}
+        <Link href="/multi-counter/">multi counter</Link> works as a{" "}
+        <strong>multiple tally counter</strong> online, one counter per option.
+      </p>
+
       <UseCases cases={CASES} />
 
       <h2 id="tally-marks">How to read tally marks</h2>
@@ -98,6 +116,10 @@ export default function TallyCounterPage() {
           { q: "Is this tally counter free and private?", a: "Yes. It is free with no sign-up, and your tally is stored only in your browser on this device." },
           { q: "Can I use it on my phone?", a: "Yes. It works in any phone browser. Tap “Add mark” for each item; the button is large enough to use one-handed." },
           { q: "What happens with very large counts?", a: "The counter keeps going. To stay readable, it shows the most recent 200 marks and notes how many earlier ones there are; the total underneath is always exact." },
+          { q: "What is a tally marker?", a: "A tally marker is a single mark in a tally. Four straight marks and a diagonal fifth make a group of five. This tool draws each tally marker for you — tap “Add mark” and it appears, already grouped." },
+          { q: "Is there a tally counter app I can download?", a: "There is nothing to download. This tally counter app runs in your browser on Android, iPhone and computers. Add the page to your home screen and it opens like a free tally app." },
+          { q: "Can I use it as a tally tracker or tally keeper?", a: "Yes. Use it as a tally tracker for events and surveys, or a tally keeper for scores and votes. The total under the marks is always exact, so you never have to count the marks by hand." },
+          { q: "Can teachers use it as a tally mark maker?", a: "Yes. Show it on a projector as a tally board for class votes, or use the tally chart on this page as a printable tally mark maker for worksheets." },
           { q: "Can I tally more than one thing at once?", a: "Use the multi counter. Give each option its own named counter and see every total, plus the grand total, in one place." },
         ]}
       />

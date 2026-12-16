@@ -36,6 +36,17 @@ export default function ScoreCounterPage() {
         ]}
       />
 
+      <h2>Score counter, score clicker and scoreboard</h2>
+      <p>
+        This <strong>score counter</strong> works as a{" "}
+        <strong>score clicker</strong> — tap + 1 every time a player scores —
+        and as a <strong>2-player scoreboard</strong> that keeps the win
+        history between games. Use it as a <strong>score counter
+        clicker</strong> for board games and sports, or a{" "}
+        <strong>tally score keeper</strong> for darts, pool and quiz nights.
+        The win count is your running tally score for the whole evening.
+      </p>
+
       <UseCases cases={CASES} title="Games it works for" />
 
       <p>
@@ -51,6 +62,7 @@ export default function ScoreCounterPage() {
           { q: "Can I rename the players?", a: "Yes. Tap a player’s name and type. Names, scores and wins are saved in your browser." },
           { q: "How does the win history work?", a: "When a game ends, tap “Win for …”. That player’s win count goes up by one and both scores reset to 0 for the next game. “Reset everything” clears names, scores and wins." },
           { q: "Can I use it for more than two players?", a: "This scoreboard is built for two. For three or more, use the multi counter with one named counter per player." },
+          { q: "Is this a score clicker?", a: "Yes. It works as a score clicker and a score counter clicker: tap + 1 when a player scores, − to correct a mistake. The win history acts as a tally scoreboard across games." },
           { q: "Does it work on a tablet in the middle of the table?", a: "Yes. The layout keeps both scores side by side on phones, tablets and laptops so everyone can see them." },
         ]}
       />
