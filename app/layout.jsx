@@ -1,20 +1,24 @@
 import "./globals.css";
 import Link from "next/link";
-import { Instrument_Sans, Bricolage_Grotesque } from "next/font/google";
+import localFont from "next/font/local";
 import { SITE_URL } from "../lib/meta";
 import SiteNav from "../components/SiteNav";
 import { TOOLS, GUIDES } from "../components/shared";
 
-const ui = Instrument_Sans({
-  subsets: ["latin"],
+// Fonts are self-hosted (variable woff2, latin subset) so the build never
+// downloads from Google Fonts — next/font/google crashed on Vercel when
+// Google returned font URLs in a format this Next.js version can't parse.
+const ui = localFont({
+  src: "./fonts/InstrumentSans-latin.woff2",
+  weight: "400 700",
   variable: "--font-ui-face",
   display: "swap",
 });
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
+const display = localFont({
+  src: "./fonts/BricolageGrotesque-latin.woff2",
+  weight: "500 800",
   variable: "--font-display-face",
   display: "swap",
-  weight: ["500", "700", "800"],
 });
 
 export const metadata = {
